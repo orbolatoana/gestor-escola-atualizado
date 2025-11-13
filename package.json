@@ -1,0 +1,15 @@
+{
+  "name": "gestor-escola",
+  "version": "1.0.0",
+  "description": "GESTOR DE ESCOLA",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Ana Clara",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {}
+}
